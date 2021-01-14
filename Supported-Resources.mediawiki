@@ -1,0 +1,43 @@
+== AWS ==
+
+{|
+! Resource
+! Cost factors
+! Additional notes
+|-
+| <code>aws_instance</code>
+|
+* Location
+* Instance type
+* Tenancy - only "shared" and "dedicated"
+* Operating system - currently only Linux supported, every instance is treated as a Linux instance
+* Pre-installed S/W - currently not supported, the value of "NA" is used instead
+* Storage - see more in the <code>aws_volume</code> entry
+|
+* Only "On Demand" instances are supported.
+* Only compute and storage costs are estimated. GPU, monitoring, etc. are not taken into account.
+* The estimation process assumes the instance is running for 730 hours in a month, non-stop.
+|-
+| <code>aws_db_instance</code>
+|
+* Location
+* Instance class
+* Database engine and edition
+* License model - "License included" or "Bring your own license"
+* Deployment option - "Single-AZ" or "Multi-AZ"
+* Allocated storage
+* Storage type - "Magnetic" (standard), "Provisioned IOPS" (io1), "General Purpose" (gp2)
+* Provisioned IOPS - only for this type of storage
+|Only "On Demand" database instances are supported.
+|-
+| <code>aws_volume</code>
+|
+* Location
+* Volume type - "gp2" by default
+* Volume size - 8GB by default
+* Provisioned IOPS - only for "io1" and "io2" volume types; 100 by default
+|
+|-
+|}
+
+More coming soon!
