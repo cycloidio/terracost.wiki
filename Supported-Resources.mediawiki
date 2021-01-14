@@ -16,7 +16,7 @@
 |
 * Only "On Demand" instances are supported.
 * Only compute and storage costs are estimated. GPU, monitoring, etc. are not taken into account.
-* The estimation process assumes the instance is running for 730 hours in a month, non-stop.
+* Uptime of 730 hours in a month (non-stop) is assumed.
 |-
 | <code>aws_db_instance</code>
 |
@@ -28,7 +28,9 @@
 * Allocated storage
 * Storage type - "Magnetic" (standard), "Provisioned IOPS" (io1), "General Purpose" (gp2)
 * Provisioned IOPS - only for this type of storage; 100 by default
-|Only "On Demand" database instances are supported.
+|
+* Only "On Demand" database instances are supported.
+* Uptime of 730 months in a month (non-stop) is assumed.
 |-
 | <code>aws_volume</code>
 |
