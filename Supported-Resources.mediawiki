@@ -27,7 +27,7 @@
 * Deployment option - "Single-AZ" or "Multi-AZ"
 * Allocated storage
 * Storage type - "Magnetic" (standard), "Provisioned IOPS" (io1), "General Purpose" (gp2)
-* Provisioned IOPS - only for this type of storage
+* Provisioned IOPS - only for this type of storage; 100 by default
 |Only "On Demand" database instances are supported.
 |-
 | <code>aws_volume</code>
