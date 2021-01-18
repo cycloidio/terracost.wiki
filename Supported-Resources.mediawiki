@@ -12,7 +12,7 @@
 * Tenancy - only "shared" and "dedicated"
 * Operating system - currently only Linux supported, every instance is treated as a Linux instance
 * Pre-installed S/W - currently not supported, the value of "NA" is used instead
-* Storage - see more in the <code>aws_volume</code> entry
+* Storage - see more in the <code>aws_ebs_volume</code> entry
 |
 * Only "On Demand" instances are supported.
 * Only compute and storage costs are estimated. GPU, monitoring, etc. are not taken into account.
@@ -32,7 +32,7 @@
 * Only "On Demand" database instances are supported.
 * Uptime of 730 months in a month (non-stop) is assumed.
 |-
-| <code>aws_volume</code>
+| <code>aws_ebs_volume</code>
 |
 * Location
 * Volume type - "gp2" by default
