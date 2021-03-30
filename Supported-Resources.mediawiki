@@ -40,6 +40,18 @@
 * Provisioned IOPS - only for "io1" and "io2" volume types; 100 by default
 |
 |-
+| <code>aws_lb</code> / <code>aws_alb</code>
+|
+* Location
+* Load balancer type - "application" by default
+|
+* Cost of Load Balancer Capacity Units (LCU's) per hour is not estimated.
+|-
+| <code>aws_elb</code>
+|
+* Location
+|
+* Data transfer usage cost is not estimated.
 |}
 
 More coming soon!
