@@ -30,7 +30,7 @@
 * Provisioned IOPS - only for this type of storage; 100 by default
 |
 * Only "On Demand" database instances are supported.
-* Uptime of 730 months in a month (non-stop) is assumed.
+* Uptime of 730 hours in a month (non-stop) is assumed.
 |-
 | <code>aws_ebs_volume</code>
 |
